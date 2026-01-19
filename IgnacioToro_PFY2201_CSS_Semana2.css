@@ -1,0 +1,148 @@
+/* ===============================
+   RESET BÁSICO Y VARIABLES
+   =============================== */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --color-principal: #1f2933;
+  --color-secundario: #3b82f6;
+  --color-fondo: #f5f7fa;
+  --color-blanco: #ffffff;
+  --color-borde: #d1d5db;
+  --fuente-base: "Arial", "Helvetica", sans-serif;
+}
+
+/* ===============================
+   ESTILOS GENERALES
+   =============================== */
+body {
+  font-family: var(--fuente-base);
+  background-color: var(--color-fondo);
+  color: var(--color-principal);
+  line-height: 1.6;
+}
+
+/* ===============================
+   HEADER Y NAVEGACIÓN
+   =============================== */
+header {
+  background-color: var(--color-principal);
+  color: var(--color-blanco);
+  padding: 1.5rem;
+  border-bottom: 4px solid var(--color-secundario);
+}
+
+header h1 {
+  margin-bottom: 1rem;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 1rem;
+}
+
+nav a {
+  color: var(--color-blanco);
+  text-decoration: none;
+  padding: 0.4rem 0.6rem;
+  border-radius: 4px;
+}
+
+/* Selector avanzado */
+nav a:hover {
+  background-color: var(--color-secundario);
+}
+
+/* ===============================
+   CONTENIDO PRINCIPAL
+   =============================== */
+main#contenido {
+  max-width: 1100px;
+  margin: 2rem auto;
+  padding: 1.5rem;
+  background-color: var(--color-blanco);
+  border: 1px solid var(--color-borde);
+  border-radius: 8px;
+}
+
+/* Secciones */
+section {
+  margin-bottom: 2rem;
+  padding: 1rem;
+  border: 1px solid var(--color-borde);
+  border-radius: 6px;
+}
+
+/* ===============================
+   LISTAS
+   =============================== */
+ul li {
+  margin-left: 1.2rem;
+  margin-bottom: 0.4rem;
+}
+
+ol li {
+  margin-left: 1.2rem;
+  margin-bottom: 0.4rem;
+}
+
+/* Selector avanzado */
+ol li:nth-child(odd) {
+  color: var(--color-secundario);
+}
+
+
+/* ===============================
+   PRODUCTO DESTACADO
+   =============================== */
+article {
+  margin-top: 1rem;
+  padding: 1rem;
+  border: 2px solid var(--color-secundario);
+  border-radius: 8px;
+}
+
+figure {
+  margin: 1rem 0;
+  text-align: center;
+}
+
+figure img {
+  max-width: 100%;
+  border-radius: 6px;
+  border: 1px solid var(--color-borde);
+}
+
+figcaption {
+  font-size: 0.9rem;
+  margin-top: 0.5rem;
+  color: #555;
+}
+
+/* ===============================
+   ENLACES
+   =============================== */
+a {
+  color: var(--color-secundario);
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* ===============================
+   FOOTER
+   =============================== */
+footer {
+  text-align: center;
+  padding: 1rem;
+  margin-top: 2rem;
+  background-color: var(--color-principal);
+  color: var(--color-blanco);
+  border-top: 4px solid var(--color-secundario);
+}
